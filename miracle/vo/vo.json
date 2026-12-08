@@ -1,14 +1,18 @@
 {
- "v": 1,
- "about": "Miracle Remix story voices. Keys: s0..s5 opening pages, e0..e5 ending pages. Kiri's pages (s1,s4,e1,e4) get miracle_kiri_01..04.mp3 when recorded.",
+ "v": 2,
+ "about": "Miracle Remix story voices. Keys: s0..s5 opening pages, e0..e5 ending pages.",
  "lines": {
   "s0": "miracle_narr_01.mp3",
+  "s1": "miracle_kiri_01.mp3",
   "s2": "miracle_lumi_01.mp3",
   "s3": "miracle_narr_02.mp3",
+  "s4": "miracle_kiri_02.mp3",
   "s5": "miracle_lumi_02.mp3",
   "e0": "miracle_narr_03.mp3",
+  "e1": "miracle_kiri_03.mp3",
   "e2": "miracle_lumi_03.mp3",
   "e3": "miracle_narr_04.mp3",
+  "e4": "miracle_kiri_04.mp3",
   "e5": "miracle_lumi_04.mp3"
  }
 }
