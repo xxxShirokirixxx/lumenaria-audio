@@ -1,5 +1,5 @@
 {
-"v": 1,
+"v": 2,
 "about": "voice lines: \"<who>|<on-screen words, lower-case, letters and digits only>\" -> file in this folder",
 "lines": {
 "*|a sound check from somewhere very bright can you hear me okay we re live somebody laughs kindly it was her own voice": "lumi_021.mp3",
@@ -37,6 +37,22 @@
 "*|three groups of three one weighing tells me which group it s in": "lumi_018.mp3",
 "*|when we re out i want the longest laziest stream nothing planned just you me and everyone saying hi": "lumi_002.mp3",
 "*|whoever made the wristband spelled my name wrong i just i felt that": "lumi_030.mp3",
-"*|you re upstairs aren t you": "lumi_008.mp3"
+"*|you re upstairs aren t you": "lumi_008.mp3",
+"*|admitted the twelfth lost a daughter on the fourteenth do you see the order the grief came after the admission we gave it to her": "sfd_attending_04.mp3",
+"*|her door orange behind it you remember it because we wrote it down for you": "sfd_attending_05.mp3",
+"*|seven candles you never counted them we did": "sfd_attending_06.mp3",
+"*|a coat on a hook child sized stand still and it will fit you again": "sfd_attending_07.mp3",
+"*|the attending whole again washes its hands at a white enamel basin the water runs off as light without turning she took the treatment beautifully send the next one down": "sfd_attending_08.mp3",
+"*|you let the other one go let me go too": "sfd_oldestprevious_01.mp3",
+"*|please don t let them keep me": "sfd_oldestprevious_02.mp3",
+"*|you re brighter than i was you might make it down": "sfd_oldestprevious_03.mp3",
+"*|please they tied me to the ceiling so i would stay cut the light let me go": "sfd_beggar_01.mp3",
+"*|the tether parts like a held breath thank you the beggar becomes light and the light goes up": "sfd_beggar_02.mp3",
+"*|that isn t how it goes": "sfd_monitorvoice_01.mp3",
+"*|the monitor whispers close and fond lumi lumenara lu men ar ee a goodnight lumenara": "sfd_monitorvoice_02.mp3",
+"*|hello is anyone": "sfd_adistantvoice_01.mp3",
+"*|sorry sorry": "sfd_orderly_01.mp3",
+"*|i made her of light and the light was mine to give and i gave it freely nobody harvests a gift the architect": "sfd_architect_01.mp3",
+"*|a big warm hand adjusts a small light rig over her shoulder a voice off mic there that s your light keep it": "sfd_voiceoffmic_01.mp3"
 }
 }
