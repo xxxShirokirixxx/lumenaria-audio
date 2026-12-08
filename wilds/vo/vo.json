@@ -1,5 +1,5 @@
 {
-"v": 1,
+"v": 2,
 "about": "voice lines: \"<who>|<on-screen words, lower-case, letters and digits only>\" -> file in this folder",
 "lines": {
 "hazel|hi i m hazel the ranger up here i am counting the valley s animals this year could you photograph four kinds for my book a doe a buck the one with antlers a wild boar and a bunny take out the camera with q frame the animal and press space": "hazel_01.mp3",
@@ -17,6 +17,30 @@
 "hazel|the whole savanna herd is running west and nothing is chasing them catch up and bag 3 zebra before they leave the range stay out of the stampede there are no wolves on the savanna there never were": "hazel_13.mp3",
 "hazel|campers say they see eyes in the trees after sunset probably owls photograph three pairs so i can put this to rest they vanish if you rush them if a little kid shows up in your pictures there are no kids out here": "hazel_14.mp3",
 "hazel|the bulls answer a call at dusk use your caller c and bag 3 elk if something answers from the wrong side of the ridge it is not an elk any more shoot it before it reaches you": "hazel_15.mp3",
-"hazel|a lantern is drifting over mirror lake and every moth in the valley follows it she swings that lantern like a scythe and throws her moths at you shoot the moths out of the air and when her lantern flares strike it": "hazel_16.mp3"
+"hazel|a lantern is drifting over mirror lake and every moth in the valley follows it she swings that lantern like a scythe and throws her moths at you shoot the moths out of the air and when her lantern flares strike it": "hazel_16.mp3",
+"hazel|find your way around pine valley and bag 3 deer with your bow open the map to see where they graze then walk there sneak hold x as you get close and put the right pin on them": "wilds_narrator_01.mp3",
+"hazel|wild boar are digging up the whole meadow bring home 3 they charge when they are cornered and a grizzly lives here too stop it before it reaches you": "wilds_narrator_02.mp3",
+"hazel|the geese are flying low over mirror lake walk down to the shore and bag 8 before sundown bramble will fetch them from the reeds": "wilds_narrator_03.mp3",
+"hazel|big bull elk up on frost ridge they take a few hits so aim for the head get close and hold steady careful near the cliff edges": "wilds_narrator_04.mp3",
+"hazel|a bison herd is crossing the snowfield they are tough as boulders and if you get too close they charge head shots count double": "wilds_narrator_05.mp3",
+"hazel|antelope are quick and they see far so stay low and creep in close watch the fuel gauge it is our clock out here": "wilds_narrator_06.mp3",
+"hazel|zebra on the plain and a lion has been following the herd if it charges stand your ground and stop it": "wilds_narrator_07.mp3",
+"hazel|the final test sunmane the biggest lion anyone has seen rules this range when he roars a charge is coming stop his charges and he will know you are the champion of lumen wilds": "wilds_narrator_08.mp3",
+"hazel|fog rolled in off the lake and i can t see the shore bag 4 deer by sound and track hazel hazel are you there she left a note gone to check the north tower keep the dog away from the camp what dog": "wilds_narrator_09.mp3",
+"hazel|hazel s radio is up at the lookout tower fetch it and bring it back to the truck if you hear footsteps when you stop walking keep going if the radio has a face don t answer it": "wilds_narrator_10.mp3",
+"hazel|hazel s notebook lists four snares by the lake check them first then set three new ones and catch three rabbits whatever emptied her snares bent the wire stay out of the shallows the leeches are back": "wilds_narrator_11.mp3",
+"hazel|there s a light on in hazel s cabin keep the three lanterns around it lit until morning the twisted things will try to snuff them relight a lantern by standing next to it something is on the roof": "wilds_narrator_12.mp3",
+"hazel|the savanna is empty every herd is gone except one lion and it won t show on the map find it by its roar and bring it in before the dark does the sky out there has turned the colour of a bruise": "wilds_narrator_13.mp3",
+"hazel|she is the last doe on the ridge that is still a doe the storm is coming and so is the hound stay within 30 m of her for fifty seconds and stop anything that runs at either of you you have six golden shots": "wilds_narrator_14.mp3",
+"hazel|those aren t zebra out there they re the wrong shape they re all bone and they don t blink bag six of the twisted beasts so we can get to the road don t look at the big one on the horizon it gets closer when you do": "wilds_narrator_15.mp3",
+"hazel|hazel s radio picked up a voice on the ridge a woman screaming in the storm when she draws breath get behind a standing stone or her scream will find you when she lunges and misses strike": "wilds_narrator_16.mp3",
+"hazel|the radio s last message came from hollow pines hazel ties orange flags to mark her way follow her six flags in order a little kid in a sun hat will try to show you the way don t follow the kid": "wilds_narrator_17.mp3",
+"hazel|your lamp is running down and the dark is moving recharge at the lamp posts things drop out of the trees here the old television in the clearing keeps saying your name last until the clock reads 5": "wilds_narrator_18.mp3",
+"hazel|the hollow wolves are hunting now and they are hunting you they circle one howls and then it runs turn it around bag five of them do not stand still in the dark for long": "wilds_narrator_19.mp3",
+"hazel|a woman in a veil carries a lantern through the graves behind the cabin when her lantern smoke reaches for you it drains your hearts shoot the lantern to break it or get out of its reach she fades and comes back where a lamp flickers": "wilds_narrator_20.mp3",
+"hazel|boot prints small hazel sized walking calmly follow them the trees here have faces and they turn to watch you there s a hunter out here too a pale one don t let him get you in his sights": "wilds_narrator_21.mp3",
+"hazel|hazel is safe in the cabin but the clearing between us and the road has a thing rooted in it haloed and winged roots race along the ground toward you step off their line when her halo cracks open shoot it when she glides to her trees shoot the glowing roots that hold her": "wilds_narrator_22.mp3",
+"hazel|dawn is coming but the dark wants one more try get hazel to the truck something with antlers taller than the trees is coming through the woods behind you do not stop shooting it only slows it down": "wilds_narrator_23.mp3",
+"hazel|we made it back to pine valley he is waiting by the truck he used to be your loyal companion now something else answers when you call still comes when you whistle c still brings back what you need just don t look too closely at his face": "wilds_narrator_24.mp3"
 }
 }
