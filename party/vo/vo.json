@@ -1,0 +1,20 @@
+{
+"v": 1,
+"about": "voice lines: \"<who>|<on-screen words, lower-case, letters and digits only>\" -> file in this folder",
+"lines": {
+"lumi|again again": "lumi_007.mp3",
+"lumi|don t stop": "lumi_003.mp3",
+"lumi|good again": "lumi_002.mp3",
+"lumi|it heard that": "lumi_008.mp3",
+"lumi|it s closer": "lumi_010.mp3",
+"lumi|keep playing": "lumi_001.mp3",
+"lumi|let s play": "lumi_014.mp3",
+"lumi|next game": "lumi_006.mp3",
+"lumi|nice one": "lumi_004.mp3",
+"lumi|oops": "lumi_011.mp3",
+"lumi|shh quietly": "lumi_012.mp3",
+"lumi|too loud": "lumi_009.mp3",
+"lumi|try again": "lumi_013.mp3",
+"lumi|you rock": "lumi_005.mp3"
+}
+}
