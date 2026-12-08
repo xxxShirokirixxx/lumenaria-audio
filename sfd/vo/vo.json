@@ -1,5 +1,5 @@
 {
-"v": 2,
+"v": 3,
 "about": "voice lines: \"<who>|<on-screen words, lower-case, letters and digits only>\" -> file in this folder",
 "lines": {
 "*|a sound check from somewhere very bright can you hear me okay we re live somebody laughs kindly it was her own voice": "lumi_021.mp3",
@@ -53,6 +53,8 @@
 "*|hello is anyone": "sfd_adistantvoice_01.mp3",
 "*|sorry sorry": "sfd_orderly_01.mp3",
 "*|i made her of light and the light was mine to give and i gave it freely nobody harvests a gift the architect": "sfd_architect_01.mp3",
-"*|a big warm hand adjusts a small light rig over her shoulder a voice off mic there that s your light keep it": "sfd_voiceoffmic_01.mp3"
+"*|a big warm hand adjusts a small light rig over her shoulder a voice off mic there that s your light keep it": "sfd_voiceoffmic_01.mp3",
+"*|she took the treatment beautifully": "sfd_attending_08.mp3",
+"*|you did good": "sfd_kiri_youdidgood.mp3"
 }
 }
